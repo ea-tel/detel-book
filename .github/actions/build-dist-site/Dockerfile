@@ -1,10 +1,7 @@
-# Docker image based on ruby:3-slim
-FROM ruby:3-slim
+# Docker image based on ruby:3.4-slim
+FROM ruby:3.4-slim
 LABEL author="Benedikt Hensen"
-LABEL version="1.1.0"
-
-# Update rubygems
-RUN gem update --system
+LABEL version="1.2.0"
 
 # install dependencies
 ENV BUNDLER_VERSION 2.6.9

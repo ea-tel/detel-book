@@ -12,7 +12,7 @@ __Step 1.__ Install [Ruby](https://www.ruby-lang.org) on your machine ([Detailed
 
 If you are going to install Ruby on a Windows machine, there is a convenient tool [RubyInstaller](https://rubyinstaller.org/downloads/).
 
-Ruby version 2.7.5 is recommended to work with this repository.
+Ruby 3.x is recommended (tested with 3.3 and 3.4) to work with this repository.
 
 __Step 2.__ Check that Ruby is successfully installed and can be accessed from the terminal / command line.
 To do this, open the Command prompt and run command:
@@ -59,15 +59,15 @@ Run the following command:
 
 *NB: In Windows 10, you probably are better off installing a particular version of bundler*
 
-    gem install bundler:2.1.4
+    gem install bundler:2.6.9
 
 __Step 6.__ Use bundler to pull Jekyll
 
 Run the following commands (make sure you run them from the /detel-book folder, as per Step 4 above):
 
     bundle install
-    
-    bundle update
+
+The repository contains a `Gemfile.lock` that pins the gem versions. Please do not commit changes to it unless you are updating dependencies on purpose.
 
 ## Build & Serve Locally
 
