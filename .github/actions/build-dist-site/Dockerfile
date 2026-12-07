@@ -1,21 +1,21 @@
-# Docker image based on ruby:2-slim
-FROM ruby:2-slim
+# Docker image based on ruby:3.4-slim
+FROM ruby:3.4-slim
 LABEL author="Benedikt Hensen"
-LABEL version="1.0.0"
+LABEL version="1.2.0"
 
 # install dependencies
-ENV BUNDLER_VERSION 2.1.4
+ENV BUNDLER_VERSION 2.6.9
 RUN apt-get update && \
     apt-get install --no-install-recommends -y \
         bats \
         build-essential \
         ca-certificates \
         curl \
-        libffi7 \
+        libffi8 \
         make \
         shellcheck \
         git-all \
-    && gem install bundler:2.1.4 \
+    && gem install bundler:2.6.9 \
     && bundle config --global silence_root_warning 1
 
 # entrypoint to the scripts

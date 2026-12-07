@@ -35,7 +35,7 @@ In order to support design-oriented educational technology research, *data colle
 >Reflection activity: When you review the two different types of goals in educational technology research, what are the goals of your own research (PhD, current research stream, etc)? To what kind of real-world environment do your designs aim to make a contribution, if any? Will – and how – answers to the research questions be useful to future educational designs (e.g., for developing curricula, lesson plans, educational technology, etc.)?
 
 ## What research questions can be answered with field studies?
-Field studies can serve all research functions, use all research designs, and answer all research questions that are discussed in the chapter [Design Based Research](https://ea-tel.github.io/detel-book/chapter/methodologies/design-based-research/).
+Field studies can serve all research functions, use all research designs, and answer all research questions that are discussed in the chapter [Design Based Research](/detel-book/chapter/methodologies/design-based-research/).
 
 The salient quality of field studies is, that they can *give insight into the socio-technical system(s) in the targeted real-world environment*: Who are the actors? What concepts and tools do they use, and how do they make use of them? What do they try to achieve? How do actors interact with each other, and what are the roles they take and the distribution of work/activities across actors? What is valued? Such knowledge can be useful as an insight prior to design (Field study of Type 1) as well as useful in relation to how an (educational technology) intervention works within the real-world environment. 
 
