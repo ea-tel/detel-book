@@ -71,14 +71,11 @@ The repository contains a `Gemfile.lock` that pins the gem versions. Please do n
 
 ## Build & Serve Locally
 
-First, please change the _config.yml "url" parameter to "http://localhost:4000".
-
-Please do not commit this change!
-Now build the page locally with the following command:
+Build the page locally with the following command:
 
     bundle exec jekyll serve
 
- Navigate your browser to `http://localhost:4000/detel-book/` to check results while you develop.
+Navigate your browser to `http://localhost:4000/detel-book/` to check results while you develop.
 
 ## How to branch and create a pull request 
 

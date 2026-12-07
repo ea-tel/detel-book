@@ -35,7 +35,7 @@ You can select one of several defined layouts for your chapter, that predominant
 | `tutorial`            | This template can be used for step-by-step tutorials such as for this chapter. | ![The tutorial icon](/detel-book/assets/images/Tutorial.png)                        | 
 | `programming-exercise`| This template is used for exercises and tutorials where the reader has to code. | ![The programming exercise icon](/detel-book/assets/images/ProgrammingExercise.png) |
 
-<sup>*Please refer to [this deployed chapter](https://ea-tel.github.io/detel-book/chapter/transversal/wellbeing/) to see an example for a reading chapter and the corresponding icon on the website.*</sup>
+<sup>*Please refer to [this deployed chapter](https://ea-tel.eu/detel-book/chapter/transversal/wellbeing/) to see an example for a reading chapter and the corresponding icon on the website.*</sup>
 
 Most layouts allow to provide the corresponding authors. These will be listed just below the main title of the page. Apart from this, a layout for posts is provided as well. This layout does not add an icon, yet requires some more attributes in the header that add a date and also an author to the post and should be used for blog posts only. These are found [here in the repository](https://github.com/ea-tel/detel-book/tree/master/_posts). For the layout `post`, please add the following header.
 
@@ -48,7 +48,7 @@ Most layouts allow to provide the corresponding authors. These will be listed ju
     permalink: /post/[post title]/
     ---
     
-<sup>*Please refer to [this deployed post](https://ea-tel.github.io/detel-book/2022/01/20/welcome.html) to see a blog post on the website.*</sup>
+<sup>*Please refer to [this deployed post](https://ea-tel.eu/detel-book/2022/01/20/welcome.html) to see a blog post on the website.*</sup>
 
 ### Hide
 The parameter hide should always be set to true. This means that it is hidden from the sidebar of the website once built. If set to false, all chapters with this setting will appear in the sidebar and overflow it with links. Thus, this should be avoided. However, the chapter will still be accessible of course by selecting it in the table of contents even if hide is set to true.
@@ -109,7 +109,7 @@ Observe, that we cite a reference "GoT", which is defined in the bibliography fi
         year = {2013},
         }
         
-<sup>*Please refer to [the deployed website section](https://ea-tel.github.io/detel-book/bibliography.html) to see how the references will be listed.*</sup>
+<sup>*Please refer to [the deployed website section](https://ea-tel.eu/detel-book/bibliography.html) to see how the references will be listed.*</sup>
 
 
 ## Chapter Design {#chapterDesign}
