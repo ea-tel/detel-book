@@ -1,5 +1,4 @@
 source "https://rubygems.org"
-ruby RUBY_VERSION
 # Specify the Bundler version
 gem "bundler", ">= 2.6.9"
 gem "addressable"

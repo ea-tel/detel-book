@@ -12,7 +12,7 @@ __Step 1.__ Install [Ruby](https://www.ruby-lang.org) on your machine ([Detailed
 
 If you are going to install Ruby on a Windows machine, there is a convenient tool [RubyInstaller](https://rubyinstaller.org/downloads/).
 
-Ruby 3.x is recommended (tested with 3.3 and 3.4) to work with this repository.
+Ruby 3.4 is recommended to work with this repository (the build server uses it); Ruby 3.3 also works.
 
 __Step 2.__ Check that Ruby is successfully installed and can be accessed from the terminal / command line.
 To do this, open the Command prompt and run command:
